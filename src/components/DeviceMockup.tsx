@@ -8,7 +8,7 @@ export default function DeviceMockup({
   return (
     <div className="relative pb-10 pr-8 sm:pb-12 sm:pr-12">
       <div className="overflow-hidden border border-ink bg-cream-soft">
-        <div className="h-[3px] w-full bg-pink-deep" />
+        <div className="h-[3px] w-full bg-gold-deep" />
         <div className="aspect-[16/10]">{browser}</div>
       </div>
 

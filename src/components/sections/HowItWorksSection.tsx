@@ -31,11 +31,11 @@ export default function HowItWorksSection() {
           <MaskReveal
             as="h2"
             delay={0.08}
-            className="mt-3 font-display text-3xl text-ink md:text-4xl"
+            className="mt-3 font-display text-3xl text-chocolate md:text-4xl"
             html={t("hiw.headline")}
           />
           <Reveal delay={0.2}>
-            <p className="mt-4 text-sm text-ink/70">{t("hiw.body")}</p>
+            <p className="mt-4 text-sm text-chocolate/70">{t("hiw.body")}</p>
           </Reveal>
         </div>
 
@@ -43,20 +43,20 @@ export default function HowItWorksSection() {
           {STEPS.map((step, i) => (
             <Reveal key={step.titleKey} delay={i * 0.1}>
               <div className="flex items-center gap-3 border border-ink/15 bg-cream-soft px-4 py-3">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center bg-pink/40">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="h-4 w-4 text-ink">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center bg-gold/40">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} className="h-4 w-4 text-chocolate">
                     <path d={ICONS[step.icon]} />
                   </svg>
                 </span>
                 <div className="min-w-0">
-                  <p className="truncate text-[13px] font-medium text-ink">{t(step.chipTitleKey)}</p>
-                  <p className="text-[11px] text-ink/70">{t(step.chipSubKey)}</p>
+                  <p className="truncate text-[13px] font-medium text-chocolate">{t(step.chipTitleKey)}</p>
+                  <p className="text-[11px] text-chocolate/70">{t(step.chipSubKey)}</p>
                 </div>
               </div>
 
-              <span className="mt-6 block font-display text-3xl text-ink/20">{String(i + 1).padStart(2, "0")}</span>
-              <h3 className="mt-3 font-display text-lg text-ink">{t(step.titleKey)}</h3>
-              <p className="mt-2 text-sm text-ink/60">{t(step.bodyKey)}</p>
+              <span className="mt-6 block font-display text-3xl text-chocolate/20">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="mt-3 font-display text-lg text-chocolate">{t(step.titleKey)}</h3>
+              <p className="mt-2 text-sm text-chocolate/60">{t(step.bodyKey)}</p>
             </Reveal>
           ))}
         </div>

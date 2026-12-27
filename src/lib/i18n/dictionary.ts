@@ -12,11 +12,13 @@ export const dict = {
     "nav.bookFreeCall": "Book a Free Call",
 
     "hero.eyebrow": "Elaris Media",
+    "hero.grow": "Grow",
     "hero.headline": "Marketing That Actually <em>Fits</em> Your Business.",
     "hero.body":
       "Strategy, content, web development and ads — built around your goals, your business and your budget. Not someone else's package.",
     "hero.ctaPrimary": "Book a Free Call",
     "hero.ctaSecondary": "Explore Our Work",
+    "hero.photoAlt": "Behind the lens at Elaris Media",
 
     "ads.eyebrow": "Where the traffic comes from",
     "ads.headline": "Content that's found. Ads that convert.",
@@ -181,11 +183,13 @@ export const dict = {
     "nav.bookFreeCall": "Agendar Llamada Gratis",
 
     "hero.eyebrow": "Elaris Media",
+    "hero.grow": "Crece",
     "hero.headline": "Marketing Que Realmente <em>Se Adapta</em> a Tu Negocio.",
     "hero.body":
       "Estrategia, contenido, desarrollo web y publicidad — construido alrededor de tus metas, tu negocio y tu presupuesto. No el paquete de alguien más.",
     "hero.ctaPrimary": "Agendar Llamada Gratis",
     "hero.ctaSecondary": "Ver Nuestro Trabajo",
+    "hero.photoAlt": "Detrás de la cámara en Elaris Media",
 
     "ads.eyebrow": "De dónde viene el tráfico",
     "ads.headline": "Contenido que se encuentra. Anuncios que convierten.",

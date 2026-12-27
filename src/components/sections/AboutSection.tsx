@@ -26,19 +26,19 @@ export default function AboutSection() {
           <MaskReveal
             as="h2"
             delay={0.08}
-            className="mt-3 font-display text-3xl text-ink md:text-4xl"
+            className="mt-3 font-display text-3xl text-chocolate md:text-4xl"
             html={t("about.headline")}
           />
           <Reveal delay={0.2}>
-            <p className="mt-4 text-sm text-ink/70">{t("about.body")}</p>
+            <p className="mt-4 text-sm text-chocolate/70">{t("about.body")}</p>
           </Reveal>
         </div>
 
         <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {PILLARS.map((p, i) => (
             <Reveal key={p.titleKey} delay={i * 0.08} className="border-t border-ink/15 pt-5">
-              <h3 className="font-display text-lg text-ink">{t(p.titleKey)}</h3>
-              <p className="mt-1 font-display text-sm italic text-ink/70">{t(p.subKey)}</p>
+              <h3 className="font-display text-lg text-chocolate">{t(p.titleKey)}</h3>
+              <p className="mt-1 font-display text-sm italic text-chocolate/70">{t(p.subKey)}</p>
             </Reveal>
           ))}
         </div>
@@ -51,11 +51,11 @@ export default function AboutSection() {
             <MaskReveal
               as="h3"
               delay={0.06}
-              className="mt-3 font-display text-2xl text-ink"
+              className="mt-3 font-display text-2xl text-chocolate"
               html={t("about.philosophy.headline")}
             />
             <Reveal delay={0.16}>
-              <p className="mt-4 text-sm leading-relaxed text-ink/70">{t("about.philosophy.body")}</p>
+              <p className="mt-4 text-sm leading-relaxed text-chocolate/70">{t("about.philosophy.body")}</p>
             </Reveal>
           </div>
           <div>
@@ -65,11 +65,11 @@ export default function AboutSection() {
             <MaskReveal
               as="h3"
               delay={0.06}
-              className="mt-3 font-display text-2xl text-ink"
+              className="mt-3 font-display text-2xl text-chocolate"
               html={t("about.personal.headline")}
             />
             <Reveal delay={0.16}>
-              <p className="mt-4 text-sm leading-relaxed text-ink/70">{t("about.personal.body")}</p>
+              <p className="mt-4 text-sm leading-relaxed text-chocolate/70">{t("about.personal.body")}</p>
             </Reveal>
           </div>
         </div>

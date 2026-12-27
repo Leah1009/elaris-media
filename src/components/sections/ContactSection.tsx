@@ -64,35 +64,35 @@ export default function ContactSection() {
       : "Hi Elaris Media! I'd like to book a free strategy call.";
 
   return (
-    <section id="contact" className="bg-ink px-6 py-28 text-cream-soft">
+    <section id="contact" className="bg-chocolate px-6 py-28 text-cream-soft">
       <div className="mx-auto max-w-4xl">
         <Reveal className="text-center">
-          <Eyebrow tone="pink" className="justify-center">{t("finalcta.eyebrow")}</Eyebrow>
+          <Eyebrow tone="gold" className="justify-center">{t("finalcta.eyebrow")}</Eyebrow>
           <h2 className="mx-auto mt-3 max-w-2xl font-display text-3xl md:text-4xl">
-            {t("finalcta.headline")} <em className="bg-pink px-1 text-ink not-italic">{t("finalcta.accent")}</em>
+            {t("finalcta.headline")} <em className="bg-pink px-1 text-chocolate not-italic">{t("finalcta.accent")}</em>
           </h2>
           <p className="mx-auto mt-4 max-w-md text-sm text-cream-soft/70">{t("finalcta.body")}</p>
           <a
             href={waLink(waMessage)}
             target="_blank"
             rel="noopener"
-            className="mt-7 inline-block rounded-full border border-cream-soft/25 px-6 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:border-pink hover:text-pink"
+            className="mt-7 inline-block rounded-full border border-cream-soft/25 px-6 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:border-gold hover:text-gold"
           >
             {t("finalcta.ctaSecondary")}
           </a>
         </Reveal>
 
-        <Reveal delay={0.1} className="mx-auto mt-16 max-w-2xl rounded-lg bg-cream-soft p-8 text-ink md:p-10">
+        <Reveal delay={0.1} className="mx-auto mt-16 max-w-2xl rounded-lg bg-cream-soft p-8 text-chocolate md:p-10">
           {status === "success" ? (
             <div className="py-6 text-center">
               <Eyebrow className="justify-center">{t("form.eyebrow")}</Eyebrow>
-              <h3 className="mt-3 font-display text-2xl text-ink">{t("form.successTitle")}</h3>
-              <p className="mx-auto mt-3 max-w-sm text-sm text-ink/70">{t("form.successBody")}</p>
+              <h3 className="mt-3 font-display text-2xl text-chocolate">{t("form.successTitle")}</h3>
+              <p className="mx-auto mt-3 max-w-sm text-sm text-chocolate/70">{t("form.successBody")}</p>
               <a
                 href={waLink(waMessage)}
                 target="_blank"
                 rel="noopener"
-                className="mt-7 inline-block rounded-full border border-ink bg-ink px-7 py-3 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-pink-deep hover:text-ink"
+                className="mt-7 inline-block rounded-full border border-chocolate bg-chocolate px-7 py-3 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-gold hover:text-chocolate"
               >
                 {t("finalcta.ctaSecondary")}
               </a>
@@ -105,11 +105,11 @@ export default function ContactSection() {
               <MaskReveal
                 as="h3"
                 delay={0.08}
-                className="mt-2 font-display text-2xl text-ink"
+                className="mt-2 font-display text-2xl text-chocolate"
                 html={t("form.headline")}
               />
               <Reveal delay={0.2}>
-                <p className="mt-2 text-sm text-ink/70">{t("form.body")}</p>
+                <p className="mt-2 text-sm text-chocolate/70">{t("form.body")}</p>
               </Reveal>
 
               <form onSubmit={handleSubmit} className="mt-7 flex flex-col gap-5">
@@ -124,46 +124,46 @@ export default function ContactSection() {
                   aria-hidden="true"
                 />
                 <div className="grid gap-5 sm:grid-cols-2">
-                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-ink/60">
+                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-chocolate/60">
                     {t("form.businessName")}
                     <input
                       required
                       value={business}
                       onChange={(e) => setBusiness(e.target.value)}
-                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-ink outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
+                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-chocolate outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
                     />
                   </label>
-                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-ink/60">
+                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-chocolate/60">
                     {t("form.yourName")}
                     <input
                       required
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-ink outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
+                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-chocolate outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
                     />
                   </label>
-                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-ink/60">
+                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-chocolate/60">
                     {t("form.email")}
                     <input
                       required
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-ink outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
+                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-chocolate outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
                     />
                   </label>
-                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-ink/60">
+                  <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-chocolate/60">
                     {t("form.phone")}
                     <input
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-ink outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
+                      className="rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-chocolate outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
                     />
                   </label>
                 </div>
 
                 <div>
-                  <span className="text-[12px] uppercase tracking-[0.1em] text-ink/60">{t("form.serviceLabel")}</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-chocolate/60">{t("form.serviceLabel")}</span>
                   <div className="mt-2.5 flex flex-wrap gap-2">
                     {CHIPS.map((chip) => (
                       <button
@@ -172,8 +172,8 @@ export default function ContactSection() {
                         onClick={() => toggleChip(chip.key)}
                         className={`rounded-full border px-3.5 py-1.5 text-[12px] transition ${
                           selected.includes(chip.key)
-                            ? "border-ink bg-ink text-cream-soft"
-                            : "border-ink/20 text-ink/70 hover:border-ink/40"
+                            ? "border-chocolate bg-chocolate text-cream-soft"
+                            : "border-ink/20 text-chocolate/70 hover:border-ink/40"
                         }`}
                       >
                         {t(chip.labelKey)}
@@ -182,25 +182,25 @@ export default function ContactSection() {
                   </div>
                 </div>
 
-                <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-ink/60">
+                <label className="flex flex-col gap-1.5 text-[12px] uppercase tracking-[0.1em] text-chocolate/60">
                   {t("form.message")}
                   <textarea
                     rows={3}
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    className="resize-none rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-ink outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
+                    className="resize-none rounded-md border border-ink/15 bg-cream px-3.5 py-2.5 text-sm normal-case tracking-normal text-chocolate outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-cream-soft focus:border-ink"
                   />
                 </label>
 
                 <button
                   type="submit"
                   disabled={status === "submitting"}
-                  className="mt-1 rounded-full border border-ink bg-ink px-7 py-3 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-pink-deep hover:text-ink disabled:opacity-50"
+                  className="mt-1 rounded-full border border-chocolate bg-chocolate px-7 py-3 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-gold hover:text-chocolate disabled:opacity-50"
                 >
                   {status === "submitting" ? t("form.submitting") : t("form.submit")}
                 </button>
                 {status === "error" && <p className="text-[12px] text-red-700/80">{t("form.errorBody")}</p>}
-                <p className="text-[11px] text-ink/70">{t("form.disclaimer")}</p>
+                <p className="text-[11px] text-chocolate/70">{t("form.disclaimer")}</p>
               </form>
             </>
           )}

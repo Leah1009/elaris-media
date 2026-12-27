@@ -21,38 +21,45 @@ const SERVICES: { id: string; titleKey: DictKey; bodyKey: DictKey }[] = [
   { id: "s12", titleKey: "services.s12.title", bodyKey: "services.s12.body" },
 ];
 
-function ServiceRow({ service, index, isLast }: { service: (typeof SERVICES)[number]; index: number; isLast: boolean }) {
+const ROTATIONS = [-2.5, 1.5, -1.5, 2.5, -2, 1.8];
+
+function ServiceCard({
+  service,
+  rowIndex,
+  displayIndex,
+}: {
+  service: (typeof SERVICES)[number];
+  rowIndex: number;
+  displayIndex: number;
+}) {
   const { t } = useLanguage();
+  const rotation = ROTATIONS[rowIndex % ROTATIONS.length];
+
   return (
-    <Reveal
-      delay={(index % 6) * 0.05}
-      className={`group py-6 ${isLast ? "" : "border-b border-ink/15"}`}
+    <a
+      href="#contact"
+      style={{ transform: `rotate(${rotation}deg)`, marginLeft: rowIndex === 0 ? 0 : "-3.25rem" }}
+      className="group relative z-0 flex h-[310px] w-[188px] shrink-0 flex-col overflow-hidden border border-ink/15 bg-cream-soft p-4 transition-all duration-300 hover:z-30 hover:-translate-y-2 hover:rotate-0 hover:border-chocolate md:h-[320px] md:w-[200px]"
     >
-      <div className="flex items-start justify-between gap-6">
-        <div className="flex items-baseline gap-5">
-          <span className="font-display text-sm text-ink/30 transition-colors duration-300 group-hover:text-pink-deep">
-            {String(index + 1).padStart(2, "0")}
-          </span>
-          <div>
-            <h3 className="font-display text-xl text-ink">{t(service.titleKey)}</h3>
-            <p className="mt-1.5 max-w-sm text-sm text-ink/60">{t(service.bodyKey)}</p>
-          </div>
-        </div>
-        <a
-          href="#contact"
-          className="mt-1 hidden shrink-0 text-[11px] uppercase tracking-[0.1em] text-ink underline decoration-pink-deep decoration-2 underline-offset-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100 sm:inline-block"
-        >
-          {t("services.cta")} →
-        </a>
-      </div>
-    </Reveal>
+      <span className="block h-[3px] w-10 bg-gold-deep" />
+      <span className="mt-4 font-display text-3xl text-chocolate/15">{String(displayIndex + 1).padStart(2, "0")}</span>
+      <h3 className="mt-3 max-w-[7rem] font-display text-[15px] leading-tight text-chocolate transition-[max-width] duration-300 group-hover:max-w-none">
+        {t(service.titleKey)}
+      </h3>
+      <p className="mt-2 line-clamp-2 max-w-[7rem] text-[12px] leading-relaxed text-chocolate/60 transition-[max-width] duration-300 group-hover:max-w-none">
+        {t(service.bodyKey)}
+      </p>
+      <span className="mt-auto pt-3 text-[11px] uppercase tracking-[0.1em] text-chocolate/40 transition group-hover:text-gold-deep">
+        {t("services.cta")} →
+      </span>
+    </a>
   );
 }
 
 export default function ServicesSection() {
   const { t } = useLanguage();
-  const left = SERVICES.slice(0, 6);
-  const right = SERVICES.slice(6);
+  const rowOne = SERVICES.slice(0, 6);
+  const rowTwo = SERVICES.slice(6);
 
   return (
     <section id="services" className="bg-cream px-6 py-28">
@@ -64,25 +71,39 @@ export default function ServicesSection() {
           <MaskReveal
             as="h2"
             delay={0.08}
-            className="mt-3 font-display text-3xl text-ink md:text-4xl"
+            className="mt-3 font-display text-3xl text-chocolate md:text-4xl"
             html={t("services.headline")}
           />
           <Reveal delay={0.2}>
-            <p className="mt-4 text-sm text-ink/70">{t("services.body")}</p>
+            <p className="mt-4 text-sm text-chocolate/70">{t("services.body")}</p>
           </Reveal>
         </div>
 
-        <div className="grid border-t border-ink/15 md:grid-cols-2 md:gap-x-16">
-          <div>
-            {left.map((service, i) => (
-              <ServiceRow key={service.id} service={service} index={i} isLast={i === left.length - 1} />
+        <div className="hidden md:block">
+          <Reveal className="flex pl-[3.25rem] pt-4">
+            {rowOne.map((service, i) => (
+              <ServiceCard key={service.id} service={service} rowIndex={i} displayIndex={i} />
             ))}
-          </div>
-          <div className="border-t border-ink/15 md:border-t-0 md:border-l md:border-ink/15 md:pl-16">
-            {right.map((service, i) => (
-              <ServiceRow key={service.id} service={service} index={i + 6} isLast={i === right.length - 1} />
+          </Reveal>
+          <Reveal delay={0.08} className="mt-12 flex pl-[3.25rem] pt-4">
+            {rowTwo.map((service, i) => (
+              <ServiceCard key={service.id} service={service} rowIndex={i} displayIndex={i + 6} />
             ))}
-          </div>
+          </Reveal>
+        </div>
+
+        <div className="flex flex-col divide-y divide-ink/15 border-t border-ink/15 md:hidden">
+          {SERVICES.map((service, i) => (
+            <Reveal key={service.id} delay={(i % 6) * 0.05} className="py-5">
+              <a href="#contact" className="flex items-start gap-4">
+                <span className="font-display text-sm text-chocolate/30">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <h3 className="font-display text-lg text-chocolate">{t(service.titleKey)}</h3>
+                  <p className="mt-1 text-sm text-chocolate/60">{t(service.bodyKey)}</p>
+                </div>
+              </a>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

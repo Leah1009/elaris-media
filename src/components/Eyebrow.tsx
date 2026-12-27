@@ -1,13 +1,13 @@
 const TONES = {
-  ink: "text-ink/70",
+  chocolate: "text-chocolate/70",
   cream: "text-cream-soft/70",
-  pink: "text-pink",
+  gold: "text-gold",
 };
 
 export default function Eyebrow({
   children,
   className = "",
-  tone = "ink",
+  tone = "chocolate",
 }: {
   children: React.ReactNode;
   className?: string;
@@ -15,7 +15,7 @@ export default function Eyebrow({
 }) {
   return (
     <span className={`inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.28em] ${TONES[tone]} ${className}`}>
-      <span className="h-1.5 w-1.5 shrink-0 bg-pink-deep" aria-hidden />
+      <span className="h-1.5 w-1.5 shrink-0 bg-ink" aria-hidden />
       {children}
     </span>
   );

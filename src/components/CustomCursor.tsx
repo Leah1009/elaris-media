@@ -54,7 +54,7 @@ export default function CustomCursor() {
     <div
       ref={ringRef}
       aria-hidden
-      className="pointer-events-none fixed left-0 top-0 z-[999] h-6 w-6 rounded-full border border-pink-deep/70 opacity-0 transition-[width,height,opacity] duration-200 [.has-custom-cursor_&]:opacity-100 [&.is-active]:h-9 [&.is-active]:w-9 [&.is-active]:border-pink-deep"
+      className="pointer-events-none fixed left-0 top-0 z-[999] h-6 w-6 rounded-full border border-gold-deep/70 opacity-0 transition-[width,height,opacity] duration-200 [.has-custom-cursor_&]:opacity-100 [&.is-active]:h-9 [&.is-active]:w-9 [&.is-active]:border-gold-deep"
     />
   );
 }

@@ -7,17 +7,17 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-ink/10 bg-ink px-6 py-16 text-cream-soft">
+    <footer className="border-t border-ink/10 bg-chocolate px-6 py-16 text-cream-soft">
       <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-3">
         <div>
           <div className="font-display text-lg">
-            Elaris <span className="text-pink">Media</span>
+            Elaris <span className="text-gold">Media</span>
           </div>
           <p className="mt-3 max-w-xs text-sm text-cream-soft/60">{t("footer.about")}</p>
         </div>
 
         <div>
-          <div className="text-[11px] uppercase tracking-[0.2em] text-pink">{t("footer.quickLinks")}</div>
+          <div className="text-[11px] uppercase tracking-[0.2em] text-gold">{t("footer.quickLinks")}</div>
           <ul className="mt-4 flex flex-col gap-2 text-sm text-cream-soft/70">
             <li><a href="#services" className="hover:text-cream-soft">{t("nav.services")}</a></li>
             <li><a href="#about" className="hover:text-cream-soft">{t("nav.about")}</a></li>
@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <div className="text-[11px] uppercase tracking-[0.2em] text-pink">{t("footer.contact")}</div>
+          <div className="text-[11px] uppercase tracking-[0.2em] text-gold">{t("footer.contact")}</div>
           <ul className="mt-4 flex flex-col gap-2 text-sm text-cream-soft/70">
             <li><a href="#contact" className="hover:text-cream-soft">{t("nav.bookCall")}</a></li>
           </ul>

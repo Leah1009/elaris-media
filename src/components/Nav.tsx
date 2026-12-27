@@ -50,10 +50,10 @@ export default function Nav() {
               <a
                 key={link.href}
                 href={link.href}
-                className="group relative whitespace-nowrap text-[12px] uppercase tracking-[0.05em] text-ink/70 transition hover:text-ink"
+                className="group relative whitespace-nowrap text-[12px] uppercase tracking-[0.05em] text-chocolate/70 transition hover:text-chocolate"
               >
                 {t(link.key)}
-                <span className="absolute -bottom-1 left-0 h-[1px] w-0 bg-pink-deep transition-all duration-300 group-hover:w-full" />
+                <span className="absolute -bottom-1 left-0 h-[1px] w-0 bg-gold-deep transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
           </nav>
@@ -62,7 +62,7 @@ export default function Nav() {
             <LangToggle className="hidden sm:flex" />
             <a
               href="#contact"
-              className="hidden rounded-full border border-ink bg-ink px-5 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:bg-pink-deep hover:text-ink sm:inline-block"
+              className="hidden rounded-full border border-chocolate bg-chocolate px-5 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:bg-gold hover:text-chocolate sm:inline-block"
             >
               {t("nav.bookCall")}
             </a>
@@ -95,7 +95,7 @@ export default function Nav() {
             key={link.href}
             href={link.href}
             onClick={() => setOpen(false)}
-            className="border-b border-ink/10 py-4 font-display text-xl text-ink"
+            className="border-b border-ink/10 py-4 font-display text-xl text-chocolate"
           >
             {t(link.key)}
           </a>
@@ -105,7 +105,7 @@ export default function Nav() {
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="rounded-full bg-ink px-5 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft"
+            className="rounded-full bg-chocolate px-5 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft"
           >
             {t("nav.bookFreeCall")}
           </a>

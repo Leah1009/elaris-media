@@ -26,12 +26,12 @@ export default function PortfolioReviewsSection() {
             <MaskReveal
               as="h2"
               delay={0.08}
-              className="mt-3 font-display text-3xl text-ink md:text-4xl"
+              className="mt-3 font-display text-3xl text-chocolate md:text-4xl"
             >
               {t("portfolio.headline")}
             </MaskReveal>
             <Reveal delay={0.2}>
-              <p className="mt-4 text-sm text-ink/70">{t("portfolio.body")}</p>
+              <p className="mt-4 text-sm text-chocolate/70">{t("portfolio.body")}</p>
             </Reveal>
           </div>
 
@@ -40,13 +40,13 @@ export default function PortfolioReviewsSection() {
               <DeviceMockup
                 browser={
                   <div className="flex h-full flex-col justify-center gap-2 bg-cream-deep/30 p-8 pr-[40%]">
-                    <h3 className="font-display text-base text-ink">{t("portfolio.pendingT")}</h3>
-                    <p className="max-w-xs text-[12px] text-ink/70">{t("portfolio.pendingS")}</p>
+                    <h3 className="font-display text-base text-chocolate">{t("portfolio.pendingT")}</h3>
+                    <p className="max-w-xs text-[12px] text-chocolate/70">{t("portfolio.pendingS")}</p>
                   </div>
                 }
                 phone={
                   <div className="flex h-full items-center justify-center bg-cream-soft p-3">
-                    <span className="font-display text-sm text-ink/30">E</span>
+                    <span className="font-display text-sm text-chocolate/30">E</span>
                   </div>
                 }
               />
@@ -65,12 +65,12 @@ export default function PortfolioReviewsSection() {
                   delay={0.15 + i * 0.08}
                   className="flex flex-1 items-center gap-4 border border-dashed border-ink/25 bg-cream-soft/50 px-6 py-7"
                 >
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="h-6 w-6 shrink-0 text-ink">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="h-6 w-6 shrink-0 text-chocolate">
                     <path d={cat.icon} />
                   </svg>
                   <div>
-                    <p className="font-display text-sm text-ink">{t(cat.labelKey)}</p>
-                    <p className="text-[11px] uppercase tracking-[0.1em] text-ink/70">{t("portfolio.catPending")}</p>
+                    <p className="font-display text-sm text-chocolate">{t(cat.labelKey)}</p>
+                    <p className="text-[11px] uppercase tracking-[0.1em] text-chocolate/70">{t("portfolio.catPending")}</p>
                   </div>
                 </Reveal>
               ))}
@@ -87,21 +87,21 @@ export default function PortfolioReviewsSection() {
           <MaskReveal
             as="h2"
             delay={0.08}
-            className="mt-3 font-display text-3xl text-ink md:text-4xl"
+            className="mt-3 font-display text-3xl text-chocolate md:text-4xl"
             html={t("reviews.headline")}
           />
           <Reveal delay={0.2}>
-            <p className="mx-auto mt-4 max-w-xl text-sm text-ink/70">{t("reviews.body")}</p>
+            <p className="mx-auto mt-4 max-w-xl text-sm text-chocolate/70">{t("reviews.body")}</p>
           </Reveal>
 
           <Reveal delay={0.1} className="mx-auto mt-10 max-w-lg border border-dashed border-ink/25 bg-cream-deep/50 p-10">
-            <h3 className="font-display text-lg text-ink">{t("reviews.pendingT")}</h3>
-            <p className="mt-2 text-sm text-ink/70">{t("reviews.pendingS")}</p>
+            <h3 className="font-display text-lg text-chocolate">{t("reviews.pendingT")}</h3>
+            <p className="mt-2 text-sm text-chocolate/70">{t("reviews.pendingS")}</p>
             <a
               href={waLink(reviewMsg)}
               target="_blank"
               rel="noopener"
-              className="mt-6 inline-block rounded-full border border-ink bg-ink px-6 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:bg-pink-deep hover:text-ink"
+              className="mt-6 inline-block rounded-full border border-chocolate bg-chocolate px-6 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:bg-gold hover:text-chocolate"
             >
               {t("reviews.pendingCta")}
             </a>

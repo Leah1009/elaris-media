@@ -36,8 +36,8 @@ export default function AdsAnalyticsSection() {
       <div className="mx-auto max-w-5xl">
         <div data-reveal className="mb-14 max-w-xl">
           <Eyebrow>{t("ads.eyebrow")}</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl text-ink md:text-4xl">{t("ads.headline")}</h2>
-          <p className="mt-4 text-sm text-ink/70">{t("ads.body")}</p>
+          <h2 className="mt-3 font-display text-3xl text-chocolate md:text-4xl">{t("ads.headline")}</h2>
+          <p className="mt-4 text-sm text-chocolate/70">{t("ads.body")}</p>
         </div>
 
         <div className="grid gap-10 border-t border-ink/15 pt-10 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-ink/15">
@@ -49,8 +49,8 @@ export default function AdsAnalyticsSection() {
             ] satisfies { titleKey: DictKey; bodyKey: DictKey }[]
           ).map((card) => (
             <div key={card.titleKey} data-reveal className="sm:px-10 sm:first:pl-0 sm:last:pr-0">
-              <h3 className="font-display text-lg text-ink">{t(card.titleKey)}</h3>
-              <p className="mt-2 text-sm text-ink/70">{t(card.bodyKey)}</p>
+              <h3 className="font-display text-lg text-chocolate">{t(card.titleKey)}</h3>
+              <p className="mt-2 text-sm text-chocolate/70">{t(card.bodyKey)}</p>
             </div>
           ))}
         </div>

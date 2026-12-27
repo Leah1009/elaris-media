@@ -14,13 +14,13 @@ export default function LangToggle({ className = "" }: { className?: string }) {
     >
       {(["en", "es"] as Lang[]).map((l, i) => (
         <span key={l} className="flex items-center gap-2">
-          {i > 0 && <span className="text-ink/20">/</span>}
+          {i > 0 && <span className="text-chocolate/20">/</span>}
           <button
             type="button"
             onClick={() => setLang(l)}
             aria-pressed={lang === l}
-            className={`relative pb-[3px] transition after:absolute after:inset-x-0 after:-bottom-px after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-pink-deep after:transition-transform after:duration-300 ${
-              lang === l ? "text-ink after:scale-x-100" : "text-ink/45 hover:text-ink/80"
+            className={`relative pb-[3px] transition after:absolute after:inset-x-0 after:-bottom-px after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-gold-deep after:transition-transform after:duration-300 ${
+              lang === l ? "text-chocolate after:scale-x-100" : "text-chocolate/45 hover:text-chocolate/80"
             }`}
           >
             {l.toUpperCase()}

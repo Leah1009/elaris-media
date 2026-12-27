@@ -10,13 +10,13 @@ export default function NotFound() {
     <main className="flex min-h-screen flex-col items-center justify-center bg-cream px-6 text-center">
       <Eyebrow>{t("notFound.eyebrow")}</Eyebrow>
       <h1
-        className="mt-5 max-w-xl font-display text-4xl leading-[1.1] text-ink md:text-5xl"
+        className="mt-5 max-w-xl font-display text-4xl leading-[1.1] text-chocolate md:text-5xl"
         dangerouslySetInnerHTML={{ __html: t("notFound.headline") }}
       />
-      <p className="mt-5 max-w-sm text-sm text-ink/70">{t("notFound.body")}</p>
+      <p className="mt-5 max-w-sm text-sm text-chocolate/70">{t("notFound.body")}</p>
       <a
         href="/"
-        className="mt-8 inline-block rounded-full border border-ink bg-ink px-7 py-3 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-pink-deep hover:text-ink"
+        className="mt-8 inline-block rounded-full border border-chocolate bg-chocolate px-7 py-3 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-gold hover:text-chocolate"
       >
         {t("notFound.cta")}
       </a>

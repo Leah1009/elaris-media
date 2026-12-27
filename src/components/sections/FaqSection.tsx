@@ -28,7 +28,7 @@ export default function FaqSection() {
           <MaskReveal
             as="h2"
             delay={0.08}
-            className="mt-3 font-display text-3xl text-ink md:text-4xl"
+            className="mt-3 font-display text-3xl text-chocolate md:text-4xl"
             html={t("faq.headline")}
           />
         </div>
@@ -37,11 +37,11 @@ export default function FaqSection() {
           {QA.map((qa, i) => (
             <Reveal key={qa.qKey} delay={(i % 4) * 0.05}>
               <details className="group py-5">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base text-ink marker:content-none">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base text-chocolate marker:content-none">
                   {t(qa.qKey)}
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center bg-pink/40 text-base leading-none text-ink transition group-open:rotate-45 group-open:bg-pink">+</span>
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center bg-gold/40 text-base leading-none text-chocolate transition group-open:rotate-45 group-open:bg-gold">+</span>
                 </summary>
-                <p className="mt-3 text-sm text-ink/65">{t(qa.aKey)}</p>
+                <p className="mt-3 text-sm text-chocolate/65">{t(qa.aKey)}</p>
               </details>
             </Reveal>
           ))}
