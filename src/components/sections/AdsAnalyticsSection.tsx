@@ -40,7 +40,7 @@ export default function AdsAnalyticsSection() {
           <p className="mt-4 text-sm text-ink/70">{t("ads.body")}</p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-10 border-t border-ink/15 pt-10 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-ink/15">
           {(
             [
               { titleKey: "ads.meta.title", bodyKey: "ads.meta.body" },
@@ -48,11 +48,7 @@ export default function AdsAnalyticsSection() {
               { titleKey: "ads.analytics.title", bodyKey: "ads.analytics.body" },
             ] satisfies { titleKey: DictKey; bodyKey: DictKey }[]
           ).map((card) => (
-            <div
-              key={card.titleKey}
-              data-reveal
-              className="border border-ink/15 bg-cream-soft p-7"
-            >
+            <div key={card.titleKey} data-reveal className="sm:px-10 sm:first:pl-0 sm:last:pr-0">
               <h3 className="font-display text-lg text-ink">{t(card.titleKey)}</h3>
               <p className="mt-2 text-sm text-ink/70">{t(card.bodyKey)}</p>
             </div>
