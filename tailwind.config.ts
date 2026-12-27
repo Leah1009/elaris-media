@@ -6,20 +6,20 @@ const config: Config = {
     extend: {
       colors: {
         cream: {
-          DEFAULT: "#F6F1E7",
-          soft: "#FDFBF6",
-          deep: "#EADFC8",
+          DEFAULT: "#EDE6D8",
+          soft: "#F7F3EC",
+          deep: "#DED3BE",
         },
         ink: {
-          DEFAULT: "#15120D",
-          soft: "#2B2520",
+          DEFAULT: "#0E0D0B",
+          soft: "#242019",
         },
-        gold: {
-          DEFAULT: "#A8824F",
-          deep: "#7D5E34",
-          light: "#CBA876",
+        pink: {
+          DEFAULT: "#E3B9BE",
+          deep: "#C98F97",
+          light: "#F0D9DC",
         },
-        rule: "rgba(21,18,13,0.12)",
+        rule: "rgba(14,13,11,0.14)",
       },
       fontFamily: {
         display: ["var(--font-playfair)", "serif"],

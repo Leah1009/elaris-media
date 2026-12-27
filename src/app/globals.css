@@ -8,8 +8,8 @@
 
 html,
 body {
-  background: #f6f1e7;
-  color: #15120d;
+  background: #ede6d8;
+  color: #0e0d0b;
 }
 
 body {
@@ -26,6 +26,11 @@ h4 {
   font-weight: 600;
   line-height: 1.12;
   letter-spacing: -0.01em;
+}
+
+::selection {
+  background: #e3b9be;
+  color: #0e0d0b;
 }
 
 .has-custom-cursor {

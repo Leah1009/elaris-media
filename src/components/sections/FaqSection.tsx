@@ -4,6 +4,7 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import type { DictKey } from "@/lib/i18n/dictionary";
 import Reveal from "@/components/Reveal";
 import MaskReveal from "@/components/MaskReveal";
+import Eyebrow from "@/components/Eyebrow";
 
 const QA: { qKey: DictKey; aKey: DictKey }[] = [
   { qKey: "faq.q1", aKey: "faq.a1" },
@@ -22,7 +23,7 @@ export default function FaqSection() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-12">
           <Reveal>
-            <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("faq.eyebrow")}</span>
+            <Eyebrow>{t("faq.eyebrow")}</Eyebrow>
           </Reveal>
           <MaskReveal
             as="h2"
@@ -38,7 +39,7 @@ export default function FaqSection() {
               <details className="group py-5">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base text-ink marker:content-none">
                   {t(qa.qKey)}
-                  <span className="shrink-0 text-lg text-gold-deep transition group-open:rotate-45">+</span>
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center bg-pink/40 text-base leading-none text-ink transition group-open:rotate-45 group-open:bg-pink">+</span>
                 </summary>
                 <p className="mt-3 text-sm text-ink/65">{t(qa.aKey)}</p>
               </details>

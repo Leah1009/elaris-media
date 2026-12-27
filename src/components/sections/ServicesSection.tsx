@@ -4,6 +4,7 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import type { DictKey } from "@/lib/i18n/dictionary";
 import Reveal from "@/components/Reveal";
 import MaskReveal from "@/components/MaskReveal";
+import Eyebrow from "@/components/Eyebrow";
 
 const ICONS: Record<string, string> = {
   s1: "M3 3h18v18H3zM12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M17.5 6.5h.01",
@@ -43,7 +44,7 @@ export default function ServicesSection() {
       <div className="mx-auto max-w-6xl">
         <div className="mb-14 max-w-xl">
           <Reveal>
-            <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("services.eyebrow")}</span>
+            <Eyebrow>{t("services.eyebrow")}</Eyebrow>
           </Reveal>
           <MaskReveal
             as="h2"
@@ -68,7 +69,7 @@ export default function ServicesSection() {
                 fill="none"
                 stroke="currentColor"
                 strokeWidth={1.4}
-                className="mb-3 h-6 w-6 text-gold-deep transition-transform duration-300 group-hover:scale-110"
+                className="mb-3 h-6 w-6 text-ink transition-transform duration-300 group-hover:scale-110 group-hover:text-pink-deep"
               >
                 <path d={ICONS[service.id]} />
               </svg>
@@ -76,7 +77,7 @@ export default function ServicesSection() {
               <p className="mt-1.5 text-sm text-ink/60">{t(service.bodyKey)}</p>
               <a
                 href="#contact"
-                className="mt-2 inline-block text-[11px] uppercase tracking-[0.1em] text-gold-deep opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                className="mt-2 inline-block text-[11px] uppercase tracking-[0.1em] text-ink underline decoration-pink-deep decoration-2 underline-offset-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
               >
                 {t("services.cta")} →
               </a>

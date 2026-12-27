@@ -4,6 +4,7 @@ import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import type { DictKey } from "@/lib/i18n/dictionary";
 import Reveal from "@/components/Reveal";
 import MaskReveal from "@/components/MaskReveal";
+import Eyebrow from "@/components/Eyebrow";
 
 const PILLARS: { titleKey: DictKey; subKey: DictKey }[] = [
   { titleKey: "about.p1.title", subKey: "about.p1.sub" },
@@ -20,7 +21,7 @@ export default function AboutSection() {
       <div className="mx-auto max-w-5xl">
         <div className="max-w-xl">
           <Reveal>
-            <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("about.eyebrow")}</span>
+            <Eyebrow>{t("about.eyebrow")}</Eyebrow>
           </Reveal>
           <MaskReveal
             as="h2"
@@ -37,7 +38,7 @@ export default function AboutSection() {
           {PILLARS.map((p, i) => (
             <Reveal key={p.titleKey} delay={i * 0.08} className="border-t border-ink/15 pt-5">
               <h3 className="font-display text-lg text-ink">{t(p.titleKey)}</h3>
-              <p className="mt-1 font-display text-sm italic text-gold-deep">{t(p.subKey)}</p>
+              <p className="mt-1 font-display text-sm italic text-ink/70">{t(p.subKey)}</p>
             </Reveal>
           ))}
         </div>
@@ -45,7 +46,7 @@ export default function AboutSection() {
         <div className="mt-20 grid gap-10 border-t border-ink/15 pt-16 md:grid-cols-2 md:gap-16">
           <div>
             <Reveal>
-              <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("about.philosophy.eyebrow")}</span>
+              <Eyebrow>{t("about.philosophy.eyebrow")}</Eyebrow>
             </Reveal>
             <MaskReveal
               as="h3"
@@ -59,7 +60,7 @@ export default function AboutSection() {
           </div>
           <div>
             <Reveal>
-              <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("about.personal.eyebrow")}</span>
+              <Eyebrow>{t("about.personal.eyebrow")}</Eyebrow>
             </Reveal>
             <MaskReveal
               as="h3"

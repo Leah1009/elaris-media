@@ -5,6 +5,7 @@ import Reveal from "@/components/Reveal";
 import MaskReveal from "@/components/MaskReveal";
 import { waLink } from "@/lib/constants";
 import DeviceMockup from "@/components/DeviceMockup";
+import Eyebrow from "@/components/Eyebrow";
 
 export default function PortfolioReviewsSection() {
   const { t, lang } = useLanguage();
@@ -20,7 +21,7 @@ export default function PortfolioReviewsSection() {
         <div className="mx-auto max-w-6xl">
           <div className="max-w-xl">
             <Reveal>
-              <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("portfolio.eyebrow")}</span>
+              <Eyebrow>{t("portfolio.eyebrow")}</Eyebrow>
             </Reveal>
             <MaskReveal
               as="h2"
@@ -40,7 +41,7 @@ export default function PortfolioReviewsSection() {
                 browser={
                   <div className="flex h-full flex-col justify-center gap-2 bg-cream-deep/30 p-8 pr-[40%]">
                     <h3 className="font-display text-base text-ink">{t("portfolio.pendingT")}</h3>
-                    <p className="max-w-xs text-[12px] text-ink/55">{t("portfolio.pendingS")}</p>
+                    <p className="max-w-xs text-[12px] text-ink/70">{t("portfolio.pendingS")}</p>
                   </div>
                 }
                 phone={
@@ -62,14 +63,14 @@ export default function PortfolioReviewsSection() {
                 <Reveal
                   key={cat.labelKey}
                   delay={0.15 + i * 0.08}
-                  className="flex flex-1 items-center gap-4 rounded-xl border border-dashed border-ink/20 bg-cream-soft/50 px-6 py-7"
+                  className="flex flex-1 items-center gap-4 border border-dashed border-ink/25 bg-cream-soft/50 px-6 py-7"
                 >
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="h-6 w-6 shrink-0 text-gold-deep">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.4} className="h-6 w-6 shrink-0 text-ink">
                     <path d={cat.icon} />
                   </svg>
                   <div>
                     <p className="font-display text-sm text-ink">{t(cat.labelKey)}</p>
-                    <p className="text-[11px] uppercase tracking-[0.1em] text-ink/60">{t("portfolio.catPending")}</p>
+                    <p className="text-[11px] uppercase tracking-[0.1em] text-ink/70">{t("portfolio.catPending")}</p>
                   </div>
                 </Reveal>
               ))}
@@ -81,7 +82,7 @@ export default function PortfolioReviewsSection() {
       <section id="reviews" className="bg-cream px-6 py-28">
         <div className="mx-auto max-w-4xl text-center">
           <Reveal>
-            <span className="text-[11px] uppercase tracking-[0.28em] text-gold-deep">{t("reviews.eyebrow")}</span>
+            <Eyebrow className="justify-center">{t("reviews.eyebrow")}</Eyebrow>
           </Reveal>
           <MaskReveal
             as="h2"
@@ -93,14 +94,14 @@ export default function PortfolioReviewsSection() {
             <p className="mx-auto mt-4 max-w-xl text-sm text-ink/70">{t("reviews.body")}</p>
           </Reveal>
 
-          <Reveal delay={0.1} className="mx-auto mt-10 max-w-lg rounded-lg border border-dashed border-ink/20 bg-cream-deep/50 p-10">
+          <Reveal delay={0.1} className="mx-auto mt-10 max-w-lg border border-dashed border-ink/25 bg-cream-deep/50 p-10">
             <h3 className="font-display text-lg text-ink">{t("reviews.pendingT")}</h3>
-            <p className="mt-2 text-sm text-ink/60">{t("reviews.pendingS")}</p>
+            <p className="mt-2 text-sm text-ink/70">{t("reviews.pendingS")}</p>
             <a
               href={waLink(reviewMsg)}
               target="_blank"
               rel="noopener"
-              className="mt-6 inline-block rounded-full bg-ink px-6 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:bg-gold-deep"
+              className="mt-6 inline-block rounded-full border border-ink bg-ink px-6 py-2.5 text-[12px] uppercase tracking-[0.12em] text-cream-soft transition hover:bg-pink-deep hover:text-ink"
             >
               {t("reviews.pendingCta")}
             </a>
