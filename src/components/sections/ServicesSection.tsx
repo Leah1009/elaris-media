@@ -21,29 +21,34 @@ const SERVICES: { id: string; titleKey: DictKey; bodyKey: DictKey }[] = [
   { id: "s12", titleKey: "services.s12.title", bodyKey: "services.s12.body" },
 ];
 
-const OFFSETS = [0, 28, 10, 34, 4, 22];
+const INDENT = [0, 10, 20];
 
 function ServiceFolder({ service, index }: { service: (typeof SERVICES)[number]; index: number }) {
   const { t } = useLanguage();
 
   return (
     <details
-      className="group w-[164px] shrink-0 snap-start"
-      style={{ marginTop: `${OFFSETS[index % OFFSETS.length]}px` }}
+      className="group relative"
+      style={{ marginLeft: `${INDENT[index % INDENT.length]}px` }}
     >
-      <summary className="flex min-h-[150px] cursor-pointer list-none flex-col border border-ink/15 bg-cream-soft px-4 py-5 marker:content-none transition-colors group-open:border-chocolate">
-        <span className="block h-[3px] w-8 bg-gold-deep" />
-        <span className="mt-4 font-display text-xl text-chocolate/15">{String(index + 1).padStart(2, "0")}</span>
-        <span className="mt-auto pt-4 font-display text-[15px] leading-tight text-chocolate">
-          {t(service.titleKey)}
+      <summary className="relative block cursor-pointer list-none marker:content-none">
+        <span className="absolute -top-3 left-6 h-3 w-24 rounded-t-md bg-chocolate transition-colors group-open:bg-gold-deep sm:w-32" />
+        <span className="relative flex items-center justify-between gap-4 rounded-md rounded-tl-none bg-chocolate px-5 py-4 transition-colors group-open:bg-gold-deep sm:px-6">
+          <span className="flex items-baseline gap-3">
+            <span className="font-display text-xs text-cream-soft/40">{String(index + 1).padStart(2, "0")}</span>
+            <span className="font-display text-base text-cream-soft sm:text-lg">{t(service.titleKey)}</span>
+          </span>
+          <span className="shrink-0 text-xl leading-none text-cream-soft transition-transform duration-200 group-open:rotate-45">
+            +
+          </span>
         </span>
       </summary>
 
-      <div className="border border-t-0 border-chocolate bg-chocolate px-4 py-5">
-        <p className="text-[13px] leading-relaxed text-cream-soft/80">{t(service.bodyKey)}</p>
+      <div className="-mt-px rounded-b-md border border-t-0 border-chocolate/15 bg-cream-soft px-5 py-5 sm:px-6">
+        <p className="max-w-xl text-[13px] leading-relaxed text-chocolate/75 sm:text-sm">{t(service.bodyKey)}</p>
         <a
           href="#contact"
-          className="mt-4 inline-block rounded-full border border-gold-deep px-4 py-2 text-[11px] uppercase tracking-[0.1em] text-gold transition hover:bg-gold hover:text-chocolate"
+          className="mt-4 inline-block rounded-full border border-chocolate px-5 py-2.5 text-[11px] uppercase tracking-[0.1em] text-chocolate transition hover:bg-chocolate hover:text-cream-soft"
         >
           {t("services.cta")} →
         </a>
@@ -57,8 +62,8 @@ export default function ServicesSection() {
 
   return (
     <section id="services" className="bg-cream px-6 py-28">
-      <div className="mx-auto max-w-6xl">
-        <div className="mb-14 max-w-xl">
+      <div className="mx-auto max-w-3xl">
+        <div className="mb-14">
           <Reveal>
             <Eyebrow>{t("services.eyebrow")}</Eyebrow>
           </Reveal>
@@ -69,17 +74,17 @@ export default function ServicesSection() {
             html={t("services.headline")}
           />
           <Reveal delay={0.2}>
-            <p className="mt-4 text-sm text-chocolate/70">{t("services.body")}</p>
+            <p className="mt-4 max-w-xl text-sm text-chocolate/70">{t("services.body")}</p>
           </Reveal>
         </div>
 
-        <Reveal delay={0.1} className="-mx-6 overflow-x-auto px-6 pb-4">
-          <div className="flex w-fit snap-x gap-4">
-            {SERVICES.map((service, i) => (
-              <ServiceFolder key={service.id} service={service} index={i} />
-            ))}
-          </div>
-        </Reveal>
+        <div className="space-y-5 pt-3">
+          {SERVICES.map((service, i) => (
+            <Reveal key={service.id} delay={0.04 * i}>
+              <ServiceFolder service={service} index={i} />
+            </Reveal>
+          ))}
+        </div>
       </div>
     </section>
   );
