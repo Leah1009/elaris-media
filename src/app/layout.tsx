@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Jost } from "next/font/google";
+import { Playfair_Display, Jost, Anton } from "next/font/google";
 import { LanguageProvider } from "@/lib/i18n/LanguageProvider";
 import CustomCursor from "@/components/CustomCursor";
 import "./globals.css";
@@ -16,6 +16,13 @@ const jost = Jost({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
   variable: "--font-jost",
+  display: "swap",
+});
+
+const anton = Anton({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-anton",
   display: "swap",
 });
 
@@ -78,7 +85,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${playfair.variable} ${jost.variable}`}>
+    <html lang="en" className={`${playfair.variable} ${jost.variable} ${anton.variable}`}>
       <body>
         <script
           type="application/ld+json"

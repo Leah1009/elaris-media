@@ -29,6 +29,7 @@ const config: Config = {
       fontFamily: {
         display: ["var(--font-playfair)", "serif"],
         body: ["var(--font-jost)", "sans-serif"],
+        impact: ["var(--font-anton)", "sans-serif"],
       },
     },
   },

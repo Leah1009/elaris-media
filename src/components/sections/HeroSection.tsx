@@ -7,6 +7,21 @@ import MaskReveal from "@/components/MaskReveal";
 import Parallax from "@/components/Parallax";
 import Eyebrow from "@/components/Eyebrow";
 
+function FounderPhoto({ alt, className = "" }: { alt: string; className?: string }) {
+  return (
+    <div className={`relative aspect-[3/4] overflow-hidden border border-ink bg-cream-soft ${className}`}>
+      <Image
+        src="/brand/founder.jpg"
+        alt={alt}
+        fill
+        priority
+        sizes="(min-width: 1024px) 320px, (min-width: 640px) 220px, 260px"
+        className="object-cover"
+      />
+    </div>
+  );
+}
+
 export default function HeroSection() {
   const { t } = useLanguage();
 
@@ -17,56 +32,49 @@ export default function HeroSection() {
           <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
         </Reveal>
 
-        <Reveal delay={0.05}>
+        <Reveal delay={0.05} className="mt-4 grid w-fit grid-cols-[max-content]">
           <p
             aria-hidden="true"
-            className="mt-3 select-none whitespace-nowrap font-display text-[64px] leading-[0.82] tracking-tight text-chocolate sm:text-[96px] md:text-[130px] lg:text-[180px]"
+            className="col-start-1 row-start-1 select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate text-[76px] sm:text-[140px] md:text-[195px] lg:text-[230px]"
           >
             {t("hero.grow")}
           </p>
+
+          <div className="col-start-1 row-start-1 hidden items-center justify-self-end pr-2 sm:flex sm:pr-3 lg:pr-4">
+            <Parallax amount={14}>
+              <FounderPhoto alt={t("hero.photoAlt")} className="w-[140px] sm:w-[190px] md:w-[220px] lg:w-[320px]" />
+            </Parallax>
+          </div>
         </Reveal>
 
-        <div className="relative z-10 mt-8 grid gap-10 lg:mt-[-3.5rem] lg:grid-cols-[1fr_0.8fr] lg:items-end lg:gap-14">
-          <Reveal delay={0.15} className="lg:pb-6">
-            <MaskReveal
-              as="h1"
-              delay={0.2}
-              className="max-w-md font-display text-2xl leading-snug text-chocolate sm:text-[28px]"
-              html={t("hero.headline")}
-            />
-            <p className="mt-5 max-w-md text-[15px] leading-relaxed text-chocolate/70">{t("hero.body")}</p>
+        <Reveal delay={0.12} className="mt-6 sm:hidden">
+          <FounderPhoto alt={t("hero.photoAlt")} className="mx-auto w-full max-w-[260px]" />
+        </Reveal>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <a
-                href="#contact"
-                className="rounded-full border border-chocolate bg-chocolate px-7 py-3.5 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-gold hover:text-chocolate"
-              >
-                {t("hero.ctaPrimary")}
-              </a>
-              <a
-                href="#portfolio"
-                className="rounded-full border border-ink/15 px-7 py-3.5 text-[12px] uppercase tracking-[0.14em] text-chocolate transition hover:border-ink/40"
-              >
-                {t("hero.ctaSecondary")}
-              </a>
-            </div>
-          </Reveal>
+        <Reveal delay={0.2} className="relative z-10 mt-12 max-w-md">
+          <MaskReveal
+            as="h1"
+            delay={0.25}
+            className="font-display text-2xl leading-snug text-chocolate sm:text-[28px]"
+            html={t("hero.headline")}
+          />
+          <p className="mt-5 text-[15px] leading-relaxed text-chocolate/70">{t("hero.body")}</p>
 
-          <Reveal delay={0.1} className="mx-auto w-full max-w-[280px] sm:max-w-[320px] lg:mx-0 lg:ml-auto lg:max-w-[360px]">
-            <Parallax amount={14}>
-              <div className="relative aspect-[3/4] w-full overflow-hidden border border-ink bg-cream-soft">
-                <Image
-                  src="/brand/founder.jpg"
-                  alt={t("hero.photoAlt")}
-                  fill
-                  priority
-                  sizes="(min-width: 1024px) 360px, 70vw"
-                  className="object-cover"
-                />
-              </div>
-            </Parallax>
-          </Reveal>
-        </div>
+          <div className="mt-9 flex flex-wrap items-center gap-4">
+            <a
+              href="#contact"
+              className="rounded-full border border-chocolate bg-chocolate px-7 py-3.5 text-[12px] uppercase tracking-[0.14em] text-cream-soft transition hover:bg-gold hover:text-chocolate"
+            >
+              {t("hero.ctaPrimary")}
+            </a>
+            <a
+              href="#portfolio"
+              className="rounded-full border border-ink/15 px-7 py-3.5 text-[12px] uppercase tracking-[0.14em] text-chocolate transition hover:border-ink/40"
+            >
+              {t("hero.ctaSecondary")}
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
