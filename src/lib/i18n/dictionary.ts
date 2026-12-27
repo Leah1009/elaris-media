@@ -160,6 +160,11 @@ export const dict = {
     "footer.privacy": "Privacy Policy",
     "footer.terms": "Terms of Service",
     "whatsapp.chat": "Chat with Elaris",
+
+    "notFound.eyebrow": "404",
+    "notFound.headline": "This Page Took<br>A Different Path.",
+    "notFound.body": "The page you're looking for doesn't exist — but the rest of Elaris Media still does.",
+    "notFound.cta": "Back to Home",
   },
   es: {
     "nav.home": "Inicio",
@@ -320,6 +325,11 @@ export const dict = {
     "footer.privacy": "Política de Privacidad",
     "footer.terms": "Términos de Servicio",
     "whatsapp.chat": "Chatea con Elaris",
+
+    "notFound.eyebrow": "404",
+    "notFound.headline": "Esta Página Tomó<br>Otro Camino.",
+    "notFound.body": "La página que buscas no existe — pero el resto de Elaris Media sí.",
+    "notFound.cta": "Volver al Inicio",
   },
 } as const;
 
