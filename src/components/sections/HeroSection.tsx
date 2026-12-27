@@ -28,41 +28,43 @@ export default function HeroSection() {
           <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
         </Reveal>
 
-        <Reveal delay={0.08} className="relative mt-5 hidden h-[260px] w-full overflow-hidden sm:block md:h-[340px] lg:h-[420px]">
-          <Image
-            src="/brand/founder.jpg"
-            alt={t("hero.photoAlt")}
-            fill
-            priority
-            sizes="100vw"
-            className="hidden object-cover sm:block"
-            style={{ objectPosition: "78% 25%" }}
-          />
-          <div className="absolute inset-0 hidden bg-gradient-to-r from-cream from-45% via-cream/85 via-60% to-cream/0 sm:block" />
+        <Reveal delay={0.08} className="relative mt-5 hidden h-[260px] w-full sm:flex md:h-[340px] lg:h-[420px]">
+          <div className="relative flex min-w-0 flex-[1.4] items-center overflow-hidden">
+            <p
+              aria-hidden="true"
+              className="select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate sm:text-[140px] md:text-[195px] lg:text-[230px]"
+            >
+              {t("hero.grow")}
+            </p>
 
-          <p
-            aria-hidden="true"
-            className="absolute inset-0 hidden select-none items-center whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate sm:flex sm:text-[140px] md:text-[195px] lg:text-[230px]"
-          >
-            {t("hero.grow")}
-          </p>
-
-          <div className="absolute inset-0 hidden w-full items-end justify-center pb-[8%] sm:flex">
-            <div className="flex h-[40px] w-[42%] items-end justify-between opacity-70 md:h-[55px] lg:h-[70px]">
-              {BAR_HEIGHTS.slice(0, 9).map((h, i) => (
-                <span
-                  key={i}
-                  className="w-[3px] bg-gold-deep/70 md:w-[4px] lg:w-[5px]"
-                  style={{ height: `${h}%` }}
-                />
-              ))}
+            <div className="absolute inset-0 flex w-full items-end justify-center pb-[8%]">
+              <div className="flex h-[40px] w-[70%] items-end justify-between opacity-70 md:h-[55px] lg:h-[70px]">
+                {BAR_HEIGHTS.slice(0, 9).map((h, i) => (
+                  <span
+                    key={i}
+                    className="w-[3px] bg-gold-deep/70 md:w-[4px] lg:w-[5px]"
+                    style={{ height: `${h}%` }}
+                  />
+                ))}
+              </div>
             </div>
-          </div>
 
-          <div className="absolute inset-0 hidden sm:block">
             <Label className="left-[1%] top-[10%]">{t("form.chip.social")}</Label>
             <Label className="left-[3%] top-[42%]">{t("services.s2.title")}</Label>
             <Label className="left-[0%] top-[76%]">{t("services.s5.title")}</Label>
+          </div>
+
+          <div className="relative min-w-0 flex-1 overflow-hidden">
+            <Image
+              src="/brand/founder.jpg"
+              alt={t("hero.photoAlt")}
+              fill
+              priority
+              sizes="40vw"
+              className="object-cover"
+              style={{ objectPosition: "50% 42%" }}
+            />
+            <div className="absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-cream to-transparent" />
           </div>
         </Reveal>
 
