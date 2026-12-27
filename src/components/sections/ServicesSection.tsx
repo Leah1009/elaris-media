@@ -36,7 +36,7 @@ function ServiceFolder({ service, index }: { service: (typeof SERVICES)[number];
   return (
     <details
       className="group relative"
-      style={{ marginLeft: `${INDENT[index % INDENT.length]}px`, marginTop: index === 0 ? 0 : "-10px" }}
+      style={{ marginLeft: `${INDENT[index % INDENT.length]}px`, marginTop: index === 0 ? 0 : "18px" }}
     >
       <summary className="relative block cursor-pointer list-none marker:content-none">
         <span

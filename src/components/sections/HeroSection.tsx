@@ -49,17 +49,16 @@ export default function HeroSection() {
             </div>
           </div>
 
-          <div className="col-start-1 row-start-1 hidden items-end justify-self-center pb-[6%] sm:flex">
+          <div className="col-start-1 row-start-1 hidden items-end justify-self-end sm:flex">
             <Parallax amount={10}>
-              <div className="relative aspect-[2/1] w-[160px] overflow-hidden border border-ink bg-cream-soft shadow-[0_24px_48px_-12px_rgba(20,17,16,0.4)] md:w-[220px] lg:w-[300px]">
+              <div className="relative aspect-[3/4] w-[130px] overflow-hidden border border-ink bg-cream-soft shadow-[0_24px_48px_-12px_rgba(20,17,16,0.4)] md:w-[175px] lg:w-[240px]">
                 <Image
                   src="/brand/founder.jpg"
                   alt={t("hero.photoAlt")}
                   fill
                   priority
-                  sizes="(min-width: 1024px) 300px, (min-width: 640px) 220px, 160px"
+                  sizes="(min-width: 1024px) 240px, (min-width: 640px) 175px, 130px"
                   className="object-cover"
-                  style={{ objectPosition: "50% 35%" }}
                 />
               </div>
             </Parallax>
@@ -67,10 +66,8 @@ export default function HeroSection() {
 
           <div className="col-start-1 row-start-1 hidden sm:block">
             <Label className="left-[1%] top-[6%]">{t("form.chip.social")}</Label>
-            <Label className="left-[3%] top-[32%]">{t("services.s2.title")}</Label>
-            <Label className="left-[0%] top-[78%]">{t("services.s5.title")}</Label>
-            <Label className="right-[2%] top-[4%]">{t("form.chip.ads")}</Label>
-            <Label className="right-[1%] top-[58%]">{t("form.chip.web")}</Label>
+            <Label className="left-[3%] top-[36%]">{t("services.s2.title")}</Label>
+            <Label className="left-[0%] top-[72%]">{t("services.s5.title")}</Label>
           </div>
         </Reveal>
 
