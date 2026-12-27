@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 
 export default function Footer() {
@@ -10,7 +11,8 @@ export default function Footer() {
     <footer className="border-t border-ink/10 bg-chocolate px-6 py-16 text-cream-soft">
       <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-3">
         <div>
-          <div className="font-display text-lg">
+          <Image src="/brand/elaris-mark-tile.png" alt="" width={44} height={44} className="h-11 w-11 rounded-sm" />
+          <div className="mt-4 font-display text-lg">
             Elaris <span className="text-gold">Media</span>
           </div>
           <p className="mt-3 max-w-xs text-sm text-cream-soft/60">{t("footer.about")}</p>

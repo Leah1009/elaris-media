@@ -36,12 +36,12 @@ export default function Nav() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
           <a href="#home" className="shrink-0">
             <Image
-              src="/brand/elaris-em.png"
+              src="/brand/elaris-mark-light.png"
               alt="Elaris Media"
-              width={490}
-              height={466}
+              width={763}
+              height={537}
               priority
-              className="h-11 w-auto sm:h-12"
+              className="h-9 w-auto sm:h-10"
             />
           </a>
 
