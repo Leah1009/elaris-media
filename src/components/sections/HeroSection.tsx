@@ -7,21 +7,6 @@ import MaskReveal from "@/components/MaskReveal";
 import Parallax from "@/components/Parallax";
 import Eyebrow from "@/components/Eyebrow";
 
-function FounderPhoto({ alt, className = "" }: { alt: string; className?: string }) {
-  return (
-    <div className={`relative aspect-[3/4] overflow-hidden border border-ink bg-cream-soft ${className}`}>
-      <Image
-        src="/brand/founder.jpg"
-        alt={alt}
-        fill
-        priority
-        sizes="(min-width: 1024px) 320px, (min-width: 640px) 220px, 260px"
-        className="object-cover"
-      />
-    </div>
-  );
-}
-
 export default function HeroSection() {
   const { t } = useLanguage();
 
@@ -32,7 +17,7 @@ export default function HeroSection() {
           <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
         </Reveal>
 
-        <Reveal delay={0.05} className="mt-4 grid w-fit grid-cols-[max-content]">
+        <Reveal delay={0.05} className="relative mt-4 grid w-fit grid-cols-[max-content]">
           <p
             aria-hidden="true"
             className="col-start-1 row-start-1 select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate text-[76px] sm:text-[140px] md:text-[195px] lg:text-[230px]"
@@ -40,15 +25,34 @@ export default function HeroSection() {
             {t("hero.grow")}
           </p>
 
-          <div className="col-start-1 row-start-1 hidden items-center justify-self-end pr-2 sm:flex sm:pr-3 lg:pr-4">
-            <Parallax amount={14}>
-              <FounderPhoto alt={t("hero.photoAlt")} className="w-[140px] sm:w-[190px] md:w-[220px] lg:w-[320px]" />
+          <div className="col-start-1 row-start-1 hidden items-end justify-self-center pb-[6%] sm:flex">
+            <Parallax amount={10}>
+              <div className="relative aspect-[2.2/1] w-[190px] overflow-hidden border border-ink bg-cream-soft md:w-[260px] lg:w-[360px]">
+                <Image
+                  src="/brand/founder.jpg"
+                  alt={t("hero.photoAlt")}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 420px, (min-width: 640px) 320px, 230px"
+                  className="object-cover"
+                  style={{ objectPosition: "50% 22%" }}
+                />
+              </div>
             </Parallax>
           </div>
         </Reveal>
 
         <Reveal delay={0.12} className="mt-6 sm:hidden">
-          <FounderPhoto alt={t("hero.photoAlt")} className="mx-auto w-full max-w-[260px]" />
+          <div className="relative mx-auto aspect-[3/4] w-full max-w-[260px] overflow-hidden border border-ink bg-cream-soft">
+            <Image
+              src="/brand/founder.jpg"
+              alt={t("hero.photoAlt")}
+              fill
+              priority
+              sizes="260px"
+              className="object-cover"
+            />
+          </div>
         </Reveal>
 
         <Reveal delay={0.2} className="relative z-10 mt-12 max-w-md">
