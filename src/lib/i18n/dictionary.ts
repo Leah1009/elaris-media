@@ -42,29 +42,41 @@ export const dict = {
     "services.body": "From the first post to the full campaign — every service works together, so your brand looks consistent everywhere people find you.",
     "services.cta": "I want this service",
     "services.s1.title": "Social Media Management",
-    "services.s1.body": "Consistent, on-brand content and community management that keeps your audience engaged.",
+    "services.s1.body":
+      "Consistent, on-brand content and community management that keeps your audience engaged. We handle the content calendar, captions, posting schedule and day-to-day replies, so your profiles stay active without taking up your time.",
     "services.s2.title": "Content Strategy",
-    "services.s2.body": "A clear content plan tying every post back to what your business actually needs to grow.",
+    "services.s2.body":
+      "A clear content plan tying every post back to what your business actually needs to grow. We map out themes, formats and messaging ahead of time, so every piece of content has a purpose instead of posting just to post.",
     "services.s3.title": "Video Production",
-    "services.s3.body": "Original video that sounds and looks like your brand — shot, edited and built to be watched.",
+    "services.s3.body":
+      "Original video that sounds and looks like your brand — shot, edited and built to be watched. From concept and shot list to filming and editing, we handle the full process so you get a finished video ready to publish.",
     "services.s4.title": "Reels, Posts & Stories",
-    "services.s4.body": "Short-form content made for how people actually scroll — fast, native, and on-brand.",
+    "services.s4.body":
+      "Short-form content made for how people actually scroll — fast, native, and on-brand. We plan the hook, write the script and edit each piece specifically for the platform it's going on.",
     "services.s5.title": "Copywriting",
-    "services.s5.body": "Captions, scripts and website copy that sound like you — not a template.",
+    "services.s5.body":
+      "Captions, scripts and website copy that sound like you — not a template. Every piece is written around your brand voice and what you're actually trying to get people to do next.",
     "services.s6.title": "Meta Ads",
-    "services.s6.body": "Targeted Facebook and Instagram campaigns built to bring in real leads, not just impressions.",
+    "services.s6.body":
+      "Targeted Facebook and Instagram campaigns built to bring in real leads, not just impressions. We set up the targeting, write and design the creative, and keep optimizing based on what's actually converting.",
     "services.s7.title": "Google Ads",
-    "services.s7.body": "Show up when your customers are searching — on Google Search and Maps.",
+    "services.s7.body":
+      "Show up when your customers are searching — on Google Search and Maps. We research the keywords that matter for your business and manage the campaign so your budget goes toward the searches that actually bring in customers.",
     "services.s8.title": "Website Development",
-    "services.s8.body": "Clean, fast, mobile-first websites that turn visitors into customers.",
+    "services.s8.body":
+      "Clean, fast, mobile-first websites that turn visitors into customers. Built from scratch around your business — not a generic template — with clear calls to action on every page.",
     "services.s9.title": "Landing Pages",
-    "services.s9.body": "Focused, single-purpose pages built around one offer and one clear action.",
+    "services.s9.body":
+      "Focused, single-purpose pages built around one offer and one clear action. Ideal for a specific campaign, promotion or ad, where you don't want visitors distracted by the rest of your site.",
     "services.s10.title": "Interactive & 3D Websites",
-    "services.s10.body": "Scroll-driven, cinematic web experiences for brands that need to stand apart.",
+    "services.s10.body":
+      "Scroll-driven, cinematic web experiences for brands that need to stand apart. We use motion and 3D elements with intent — to support your story, not slow the site down.",
     "services.s11.title": "Branding & Identity",
-    "services.s11.body": "Logos, colors and visual systems that make your business instantly recognizable.",
+    "services.s11.body":
+      "Logos, colors and visual systems that make your business instantly recognizable. You get a consistent visual identity you can use across your website, social media and printed materials.",
     "services.s12.title": "Marketing Strategy",
-    "services.s12.body": "A clear roadmap tying every channel together around one growth plan.",
+    "services.s12.body":
+      "A clear roadmap tying every channel together around one growth plan. Instead of running social, ads and web separately, we align them so they reinforce each other toward the same goal.",
 
     "about.eyebrow": "Why Elaris",
     "about.headline": "Marketing Should Fit<br>Your Business.",
@@ -220,29 +232,41 @@ export const dict = {
     "services.body": "Desde el primer post hasta la campaña completa — cada servicio trabaja en conjunto, para que tu marca se vea consistente en todas partes.",
     "services.cta": "Quiero este servicio",
     "services.s1.title": "Gestión de Redes Sociales",
-    "services.s1.body": "Contenido consistente y manejo de comunidad que mantiene a tu audiencia conectada.",
+    "services.s1.body":
+      "Contenido consistente y manejo de comunidad que mantiene a tu audiencia conectada. Nos encargamos del calendario de contenido, los textos, la programación de publicaciones y las respuestas del día a día, para que tus perfiles se mantengan activos sin quitarte tiempo.",
     "services.s2.title": "Estrategia de Contenido",
-    "services.s2.body": "Un plan de contenido claro que conecta cada publicación con lo que tu negocio realmente necesita.",
+    "services.s2.body":
+      "Un plan de contenido claro que conecta cada publicación con lo que tu negocio realmente necesita. Definimos temas, formatos y mensajes con anticipación, para que cada contenido tenga un propósito y no se publique solo por publicar.",
     "services.s3.title": "Producción de Video",
-    "services.s3.body": "Video original que suena y se ve como tu marca — filmado, editado y hecho para verse.",
+    "services.s3.body":
+      "Video original que suena y se ve como tu marca — filmado, editado y hecho para verse. Desde el concepto y el guion hasta la grabación y edición, nos encargamos de todo el proceso para entregarte un video listo para publicar.",
     "services.s4.title": "Reels, Posts y Stories",
-    "services.s4.body": "Contenido corto hecho para cómo la gente realmente navega — rápido, nativo y en tu estilo.",
+    "services.s4.body":
+      "Contenido corto hecho para cómo la gente realmente navega — rápido, nativo y en tu estilo. Planeamos el gancho, escribimos el guion y editamos cada pieza específicamente para la plataforma donde se publicará.",
     "services.s5.title": "Copywriting",
-    "services.s5.body": "Captions, guiones y textos web que suenan a ti — no a una plantilla.",
+    "services.s5.body":
+      "Captions, guiones y textos web que suenan a ti — no a una plantilla. Cada texto se escribe alrededor de la voz de tu marca y de lo que realmente quieres que la gente haga después de leerlo.",
     "services.s6.title": "Meta Ads",
-    "services.s6.body": "Campañas dirigidas en Facebook e Instagram creadas para traer clientes reales.",
+    "services.s6.body":
+      "Campañas dirigidas en Facebook e Instagram creadas para traer clientes reales, no solo impresiones. Configuramos la segmentación, creamos el diseño y los textos, y optimizamos constantemente según lo que realmente está convirtiendo.",
     "services.s7.title": "Google Ads",
-    "services.s7.body": "Aparece cuando tus clientes están buscando — en Google Search y Maps.",
+    "services.s7.body":
+      "Aparece cuando tus clientes están buscando — en Google Search y Maps. Investigamos las palabras clave que importan para tu negocio y manejamos la campaña para que tu presupuesto se vaya a las búsquedas que de verdad traen clientes.",
     "services.s8.title": "Desarrollo Web",
-    "services.s8.body": "Sitios web limpios, rápidos y adaptados a móvil que convierten visitantes en clientes.",
+    "services.s8.body":
+      "Sitios web limpios, rápidos y adaptados a móvil que convierten visitantes en clientes. Construidos desde cero alrededor de tu negocio — no una plantilla genérica — con llamados a la acción claros en cada página.",
     "services.s9.title": "Landing Pages",
-    "services.s9.body": "Páginas enfocadas en una sola oferta y una sola acción clara.",
+    "services.s9.body":
+      "Páginas enfocadas en una sola oferta y una sola acción clara. Ideales para una campaña, promoción o anuncio específico, donde no quieres que el visitante se distraiga con el resto de tu sitio.",
     "services.s10.title": "Sitios Web Interactivos y 3D",
-    "services.s10.body": "Experiencias web cinematográficas controladas por scroll, para marcas que necesitan destacar.",
+    "services.s10.body":
+      "Experiencias web cinematográficas controladas por scroll, para marcas que necesitan destacar. Usamos movimiento y elementos 3D con intención — para apoyar tu historia, no para hacer el sitio más lento.",
     "services.s11.title": "Branding e Identidad",
-    "services.s11.body": "Logos, colores y sistemas visuales que hacen tu negocio instantáneamente reconocible.",
+    "services.s11.body":
+      "Logos, colores y sistemas visuales que hacen tu negocio instantáneamente reconocible. Obtienes una identidad visual consistente que puedes usar en tu sitio web, redes sociales y materiales impresos.",
     "services.s12.title": "Estrategia de Marketing",
-    "services.s12.body": "Una ruta clara que conecta cada canal alrededor de un plan de crecimiento.",
+    "services.s12.body":
+      "Una ruta clara que conecta cada canal alrededor de un plan de crecimiento. En vez de manejar redes, anuncios y web por separado, los alineamos para que se refuercen entre sí hacia el mismo objetivo.",
 
     "about.eyebrow": "Por Qué Elaris",
     "about.headline": "El Marketing Debe Ajustarse<br>a Tu Negocio.",

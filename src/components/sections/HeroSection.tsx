@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import Reveal from "@/components/Reveal";
 import MaskReveal from "@/components/MaskReveal";
-import Parallax from "@/components/Parallax";
 import Eyebrow from "@/components/Eyebrow";
 
 const BAR_HEIGHTS = [40, 65, 30, 80, 50, 90, 35, 70, 45, 85, 55, 25, 75, 40, 95, 60, 30, 70];
@@ -29,17 +28,28 @@ export default function HeroSection() {
           <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
         </Reveal>
 
-        <Reveal delay={0.08} className="relative mt-5 grid w-fit grid-cols-[max-content]">
+        <Reveal delay={0.08} className="relative mt-5 hidden h-[260px] w-full overflow-hidden sm:block md:h-[340px] lg:h-[420px]">
+          <Image
+            src="/brand/founder.jpg"
+            alt={t("hero.photoAlt")}
+            fill
+            priority
+            sizes="100vw"
+            className="hidden object-cover sm:block"
+            style={{ objectPosition: "78% 25%" }}
+          />
+          <div className="absolute inset-0 hidden bg-gradient-to-r from-cream from-45% via-cream/85 via-60% to-cream/0 sm:block" />
+
           <p
             aria-hidden="true"
-            className="col-start-1 row-start-1 select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate text-[76px] sm:text-[140px] md:text-[195px] lg:text-[230px]"
+            className="absolute inset-0 hidden select-none items-center whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate sm:flex sm:text-[140px] md:text-[195px] lg:text-[230px]"
           >
             {t("hero.grow")}
           </p>
 
-          <div className="col-start-1 row-start-1 hidden w-full items-center justify-self-center sm:flex">
-            <div className="flex h-[50px] w-full items-end justify-between md:h-[70px] lg:h-[95px]">
-              {BAR_HEIGHTS.map((h, i) => (
+          <div className="absolute inset-0 hidden w-full items-end justify-center pb-[8%] sm:flex">
+            <div className="flex h-[40px] w-[42%] items-end justify-between opacity-70 md:h-[55px] lg:h-[70px]">
+              {BAR_HEIGHTS.slice(0, 9).map((h, i) => (
                 <span
                   key={i}
                   className="w-[3px] bg-gold-deep/70 md:w-[4px] lg:w-[5px]"
@@ -49,26 +59,20 @@ export default function HeroSection() {
             </div>
           </div>
 
-          <div className="col-start-1 row-start-1 hidden items-end justify-self-end sm:flex">
-            <Parallax amount={10}>
-              <div className="relative aspect-[3/4] w-[130px] overflow-hidden border border-ink bg-cream-soft shadow-[0_24px_48px_-12px_rgba(20,17,16,0.4)] md:w-[175px] lg:w-[240px]">
-                <Image
-                  src="/brand/founder.jpg"
-                  alt={t("hero.photoAlt")}
-                  fill
-                  priority
-                  sizes="(min-width: 1024px) 240px, (min-width: 640px) 175px, 130px"
-                  className="object-cover"
-                />
-              </div>
-            </Parallax>
+          <div className="absolute inset-0 hidden sm:block">
+            <Label className="left-[1%] top-[10%]">{t("form.chip.social")}</Label>
+            <Label className="left-[3%] top-[42%]">{t("services.s2.title")}</Label>
+            <Label className="left-[0%] top-[76%]">{t("services.s5.title")}</Label>
           </div>
+        </Reveal>
 
-          <div className="col-start-1 row-start-1 hidden sm:block">
-            <Label className="left-[1%] top-[6%]">{t("form.chip.social")}</Label>
-            <Label className="left-[3%] top-[36%]">{t("services.s2.title")}</Label>
-            <Label className="left-[0%] top-[72%]">{t("services.s5.title")}</Label>
-          </div>
+        <Reveal delay={0.08} className="mt-5 sm:hidden">
+          <p
+            aria-hidden="true"
+            className="select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate text-[76px]"
+          >
+            {t("hero.grow")}
+          </p>
         </Reveal>
 
         <Reveal delay={0.12} className="mt-6 sm:hidden">

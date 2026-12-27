@@ -21,13 +21,11 @@ const SERVICES: { id: string; titleKey: DictKey; bodyKey: DictKey }[] = [
   { id: "s12", titleKey: "services.s12.title", bodyKey: "services.s12.body" },
 ];
 
-const FOLDER_COLORS = [
-  { tab: "bg-chocolate-soft", body: "bg-chocolate" },
-  { tab: "bg-gold", body: "bg-gold-deep" },
-  { tab: "bg-chocolate", body: "bg-chocolate-soft" },
-];
+const FOLDER_COLORS = ["bg-chocolate", "bg-gold-deep", "bg-chocolate-soft"];
 
 const INDENT = [0, 14, 28, 42];
+
+const FOLDER_CLIP = "polygon(0 0, 40% 0, 40% 26%, 100% 26%, 100% 100%, 0% 100%)";
 
 function ServiceFolder({ service, index }: { service: (typeof SERVICES)[number]; index: number }) {
   const { t } = useLanguage();
@@ -38,24 +36,23 @@ function ServiceFolder({ service, index }: { service: (typeof SERVICES)[number];
       className="group relative"
       style={{ marginLeft: `${INDENT[index % INDENT.length]}px`, marginTop: index === 0 ? 0 : "18px" }}
     >
-      <summary className="relative block cursor-pointer list-none marker:content-none">
-        <span
-          className={`absolute -top-4 left-0 h-5 w-[42%] max-w-[210px] rounded-t-md ${color.tab}`}
+      <summary className="relative block h-[96px] w-full cursor-pointer list-none marker:content-none sm:h-[104px]">
+        <div
+          className={`absolute inset-0 shadow-[0_14px_24px_-12px_rgba(20,17,16,0.55)] transition-shadow group-open:ring-2 group-open:ring-gold ${color}`}
+          style={{ clipPath: FOLDER_CLIP }}
         />
-        <span
-          className={`relative z-10 flex items-center justify-between gap-4 rounded-md rounded-tl-none px-5 py-4 shadow-[0_10px_20px_-10px_rgba(20,17,16,0.5)] transition-shadow group-open:ring-2 group-open:ring-gold sm:px-6 ${color.body}`}
-        >
-          <span className="flex items-baseline gap-3">
-            <span className="font-display text-xs text-cream-soft/40">{String(index + 1).padStart(2, "0")}</span>
-            <span className="font-display text-base text-cream-soft sm:text-lg">{t(service.titleKey)}</span>
-          </span>
-          <span className="shrink-0 text-xl leading-none text-cream-soft transition-transform duration-200 group-open:rotate-45">
-            +
-          </span>
+        <span className="absolute left-4 top-2 font-display text-[11px] text-cream-soft/60 sm:left-5">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+        <span className="absolute bottom-3 left-5 right-14 font-display text-base text-cream-soft sm:bottom-4 sm:left-6 sm:text-lg">
+          {t(service.titleKey)}
+        </span>
+        <span className="absolute bottom-3 right-5 text-xl leading-none text-cream-soft transition-transform duration-200 group-open:rotate-45 sm:bottom-4 sm:right-6">
+          +
         </span>
       </summary>
 
-      <div className="relative z-10 -mt-px rounded-b-md border border-t-0 border-chocolate/15 bg-cream-soft px-5 py-5 sm:px-6">
+      <div className="relative z-10 -mt-px border border-t-0 border-chocolate/15 bg-cream-soft px-5 py-5 sm:px-6">
         <p className="max-w-xl text-[13px] leading-relaxed text-chocolate/75 sm:text-sm">{t(service.bodyKey)}</p>
         <a
           href="#contact"
