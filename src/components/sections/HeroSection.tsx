@@ -69,7 +69,7 @@ export default function HeroSection() {
               </div>
             }
             phone={
-              <div className="flex h-full flex-col gap-3 bg-cream-deep/40 p-3 pt-5">
+              <div className="flex h-full flex-col gap-3 bg-cream-soft p-3 pt-5">
                 <span className="mx-auto h-1 w-7 rounded-full bg-ink/20" />
                 <span className="block h-10 w-full rounded-md bg-pink/30" />
                 <span className="block h-2 w-3/4 rounded-full bg-ink/60" />

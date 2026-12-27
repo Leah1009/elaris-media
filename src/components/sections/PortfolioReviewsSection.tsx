@@ -45,7 +45,7 @@ export default function PortfolioReviewsSection() {
                   </div>
                 }
                 phone={
-                  <div className="flex h-full items-center justify-center bg-cream-deep/40 p-3">
+                  <div className="flex h-full items-center justify-center bg-cream-soft p-3">
                     <span className="font-display text-sm text-ink/30">E</span>
                   </div>
                 }
