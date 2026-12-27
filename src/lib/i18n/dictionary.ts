@@ -13,12 +13,19 @@ export const dict = {
 
     "hero.eyebrow": "Elaris Media",
     "hero.grow": "Grow",
+    "hero.subheadline": "Your Business With Us",
     "hero.headline": "Marketing That Actually <em>Fits</em> Your Business.",
     "hero.body":
       "Strategy, content, web development and ads — built around your goals, your business and your budget. Not someone else's package.",
     "hero.ctaPrimary": "Book a Free Call",
     "hero.ctaSecondary": "Explore Our Work",
     "hero.photoAlt": "Behind the lens at Elaris Media",
+    "hero.stat1.label": "No Templates",
+    "hero.stat1.desc": "Every strategy built from scratch for your brand",
+    "hero.stat2.label": "Direct Access",
+    "hero.stat2.desc": "You talk to the people managing your account",
+    "hero.stat3.label": "One Team",
+    "hero.stat3.desc": "Strategy, content, web and ads — all in one place",
 
     "ads.eyebrow": "Where the traffic comes from",
     "ads.headline": "Content that's found. Ads that convert.",
@@ -184,12 +191,19 @@ export const dict = {
 
     "hero.eyebrow": "Elaris Media",
     "hero.grow": "Crece",
+    "hero.subheadline": "Tu Negocio Con Nosotros",
     "hero.headline": "Marketing Que Realmente <em>Se Adapta</em> a Tu Negocio.",
     "hero.body":
       "Estrategia, contenido, desarrollo web y publicidad — construido alrededor de tus metas, tu negocio y tu presupuesto. No el paquete de alguien más.",
     "hero.ctaPrimary": "Agendar Llamada Gratis",
     "hero.ctaSecondary": "Ver Nuestro Trabajo",
     "hero.photoAlt": "Detrás de la cámara en Elaris Media",
+    "hero.stat1.label": "Sin Plantillas",
+    "hero.stat1.desc": "Cada estrategia construida desde cero para tu marca",
+    "hero.stat2.label": "Acceso Directo",
+    "hero.stat2.desc": "Hablas directo con quienes manejan tu cuenta",
+    "hero.stat3.label": "Un Solo Equipo",
+    "hero.stat3.desc": "Estrategia, contenido, web y publicidad, todo en un lugar",
 
     "ads.eyebrow": "De dónde viene el tráfico",
     "ads.headline": "Contenido que se encuentra. Anuncios que convierten.",
