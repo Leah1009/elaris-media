@@ -8,21 +8,24 @@ export default function LangToggle({ className = "" }: { className?: string }) {
 
   return (
     <div
-      className={`flex items-center gap-1 rounded-full border border-ink/15 bg-cream-soft/80 p-1 text-[11px] uppercase tracking-[0.14em] backdrop-blur ${className}`}
+      className={`flex items-center gap-2 text-[11px] uppercase tracking-[0.14em] ${className}`}
       role="group"
       aria-label="Language"
     >
-      {(["en", "es"] as Lang[]).map((l) => (
-        <button
-          key={l}
-          type="button"
-          onClick={() => setLang(l)}
-          className={`rounded-full px-3 py-1 transition ${
-            lang === l ? "bg-ink text-cream-soft" : "text-ink/60 hover:text-ink"
-          }`}
-        >
-          {l.toUpperCase()}
-        </button>
+      {(["en", "es"] as Lang[]).map((l, i) => (
+        <span key={l} className="flex items-center gap-2">
+          {i > 0 && <span className="text-ink/20">/</span>}
+          <button
+            type="button"
+            onClick={() => setLang(l)}
+            aria-pressed={lang === l}
+            className={`relative pb-[3px] transition after:absolute after:inset-x-0 after:-bottom-px after:h-[1.5px] after:origin-left after:scale-x-0 after:bg-pink-deep after:transition-transform after:duration-300 ${
+              lang === l ? "text-ink after:scale-x-100" : "text-ink/45 hover:text-ink/80"
+            }`}
+          >
+            {l.toUpperCase()}
+          </button>
+        </span>
       ))}
     </div>
   );

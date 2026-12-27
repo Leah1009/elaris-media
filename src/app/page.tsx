@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import CookieNotice from "@/components/CookieNotice";
 import HeroSection from "@/components/sections/HeroSection";
 import AdsAnalyticsSection from "@/components/sections/AdsAnalyticsSection";
 import AboutSection from "@/components/sections/AboutSection";
@@ -29,6 +30,7 @@ export default function Home() {
 
       <Footer />
       <FloatingWhatsApp />
+      <CookieNotice />
     </>
   );
 }

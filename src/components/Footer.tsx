@@ -36,8 +36,8 @@ export default function Footer() {
       <div className="mx-auto mt-12 flex max-w-6xl flex-col gap-3 border-t border-cream-soft/10 pt-6 text-[12px] text-cream-soft/40 sm:flex-row sm:items-center sm:justify-between">
         <span>© {year} Elaris Media. {t("footer.rights")}</span>
         <div className="flex gap-5">
-          <a href="#" className="hover:text-cream-soft/70">{t("footer.privacy")}</a>
-          <a href="#" className="hover:text-cream-soft/70">{t("footer.terms")}</a>
+          <a href="/privacy" className="hover:text-cream-soft/70">{t("footer.privacy")}</a>
+          <a href="/terms" className="hover:text-cream-soft/70">{t("footer.terms")}</a>
         </div>
       </div>
     </footer>
