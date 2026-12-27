@@ -32,7 +32,7 @@ export default function AdsAnalyticsSection() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="bg-cream-deep px-6 py-28">
+    <section ref={sectionRef} className="bg-cream px-6 py-28">
       <div className="mx-auto max-w-5xl">
         <div data-reveal className="mb-14 max-w-xl">
           <Eyebrow>{t("ads.eyebrow")}</Eyebrow>

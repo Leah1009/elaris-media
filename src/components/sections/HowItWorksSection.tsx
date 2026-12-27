@@ -22,7 +22,7 @@ export default function HowItWorksSection() {
   const { t } = useLanguage();
 
   return (
-    <section className="bg-cream px-6 py-28">
+    <section className="bg-cream-deep px-6 py-28">
       <div className="mx-auto max-w-5xl">
         <div className="max-w-xl">
           <Reveal>
