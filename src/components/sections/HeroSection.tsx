@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useLanguage } from "@/lib/i18n/LanguageProvider";
 import Reveal from "@/components/Reveal";
 import MaskReveal from "@/components/MaskReveal";
-import Eyebrow from "@/components/Eyebrow";
 
 const BAR_HEIGHTS = [40, 65, 30, 80, 50, 90, 35, 70, 45, 85, 55, 25, 75, 40, 95, 60, 30, 70];
 
@@ -24,54 +23,56 @@ export default function HeroSection() {
   return (
     <section id="home" className="relative overflow-hidden bg-cream px-6 pb-24 pt-32 md:pt-40">
       <div className="mx-auto max-w-6xl">
-        <Reveal>
-          <Eyebrow>{t("hero.eyebrow")}</Eyebrow>
-        </Reveal>
+        <Reveal
+          delay={0.08}
+          className="relative mt-5 hidden h-[320px] w-full overflow-hidden sm:block md:h-[400px] lg:h-[480px]"
+        >
+          <Image
+            src="/brand/founder.jpg"
+            alt={t("hero.photoAlt")}
+            fill
+            priority
+            sizes="100vw"
+            className="scale-110 object-cover opacity-45 blur-[3px] sm:blur-[4px] md:blur-[6px]"
+            style={{ objectPosition: "60% 42%" }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(ellipse 60% 70% at 72% 45%, transparent 0%, #F3EBDF 72%), linear-gradient(to bottom, #F3EBDF 0%, transparent 18%, transparent 82%, #F3EBDF 100%)",
+            }}
+          />
 
-        <Reveal delay={0.08} className="relative mt-5 hidden h-[260px] w-full sm:flex md:h-[340px] lg:h-[420px]">
-          <div className="relative flex min-w-0 flex-[1.4] items-center overflow-hidden">
+          <div className="absolute inset-0 flex items-center">
             <p
               aria-hidden="true"
-              className="select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate sm:text-[140px] md:text-[195px] lg:text-[230px]"
+              className="select-none whitespace-nowrap font-display italic text-chocolate sm:text-[130px] sm:font-black sm:leading-[0.82] sm:tracking-tight md:text-[180px] lg:text-[215px]"
             >
               {t("hero.grow")}
             </p>
+          </div>
 
-            <div className="absolute inset-0 flex w-full items-end justify-center pb-[8%]">
-              <div className="flex h-[40px] w-[70%] items-end justify-between opacity-70 md:h-[55px] lg:h-[70px]">
-                {BAR_HEIGHTS.slice(0, 9).map((h, i) => (
-                  <span
-                    key={i}
-                    className="w-[3px] bg-gold-deep/70 md:w-[4px] lg:w-[5px]"
-                    style={{ height: `${h}%` }}
-                  />
-                ))}
-              </div>
+          <div className="absolute inset-0 flex w-full items-end justify-center pb-[8%]">
+            <div className="flex h-[40px] w-[70%] items-end justify-between opacity-70 md:h-[55px] lg:h-[70px]">
+              {BAR_HEIGHTS.slice(0, 9).map((h, i) => (
+                <span
+                  key={i}
+                  className="w-[3px] bg-gold-deep/70 md:w-[4px] lg:w-[5px]"
+                  style={{ height: `${h}%` }}
+                />
+              ))}
             </div>
-
-            <Label className="left-[1%] top-[10%]">{t("form.chip.social")}</Label>
-            <Label className="left-[3%] top-[42%]">{t("services.s2.title")}</Label>
-            <Label className="left-[0%] top-[76%]">{t("services.s5.title")}</Label>
           </div>
 
-          <div className="relative min-w-0 flex-1 overflow-hidden">
-            <Image
-              src="/brand/founder.jpg"
-              alt={t("hero.photoAlt")}
-              fill
-              priority
-              sizes="40vw"
-              className="object-cover"
-              style={{ objectPosition: "50% 42%" }}
-            />
-            <div className="absolute inset-y-0 left-0 w-1/4 bg-gradient-to-r from-cream to-transparent" />
-          </div>
+          <Label className="left-[3%] top-[40%]">{t("services.s2.title")}</Label>
+          <Label className="left-[2%] top-[70%]">{t("services.s5.title")}</Label>
         </Reveal>
 
         <Reveal delay={0.08} className="mt-5 sm:hidden">
           <p
             aria-hidden="true"
-            className="select-none whitespace-nowrap font-impact uppercase leading-[0.78] tracking-tight text-chocolate text-[76px]"
+            className="select-none whitespace-nowrap font-display italic font-black leading-[0.82] tracking-tight text-chocolate text-[76px]"
           >
             {t("hero.grow")}
           </p>
@@ -92,7 +93,7 @@ export default function HeroSection() {
 
         <p
           aria-hidden="true"
-          className="mt-1 select-none font-impact uppercase leading-[0.9] tracking-tight text-chocolate text-[32px] sm:mt-2 sm:text-[46px] md:text-[62px] lg:text-[76px]"
+          className="mt-1 select-none font-display italic font-black leading-[0.9] tracking-tight text-chocolate text-[32px] sm:mt-2 sm:text-[46px] md:text-[62px] lg:text-[76px]"
         >
           {t("hero.subheadline")}
         </p>
