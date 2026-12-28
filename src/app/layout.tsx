@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Jost, Anton } from "next/font/google";
+import { Playfair_Display, Jost, Archivo_Black } from "next/font/google";
 import { LanguageProvider } from "@/lib/i18n/LanguageProvider";
 import CustomCursor from "@/components/CustomCursor";
 import "./globals.css";
@@ -19,10 +19,10 @@ const jost = Jost({
   display: "swap",
 });
 
-const anton = Anton({
+const archivoBlack = Archivo_Black({
   subsets: ["latin"],
   weight: ["400"],
-  variable: "--font-anton",
+  variable: "--font-grotesk",
   display: "swap",
 });
 
@@ -85,7 +85,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${playfair.variable} ${jost.variable} ${anton.variable}`}>
+    <html lang="en" className={`${playfair.variable} ${jost.variable} ${archivoBlack.variable}`}>
       <body>
         <script
           type="application/ld+json"

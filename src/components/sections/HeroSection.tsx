@@ -47,7 +47,7 @@ export default function HeroSection() {
           <div className="absolute inset-0 flex items-center">
             <p
               aria-hidden="true"
-              className="select-none whitespace-nowrap font-display italic text-chocolate sm:text-[130px] sm:font-black sm:leading-[0.82] sm:tracking-tight md:text-[180px] lg:text-[215px]"
+              className="select-none whitespace-nowrap font-impact uppercase text-chocolate sm:text-[130px] sm:leading-[0.8] sm:tracking-tight md:text-[180px] lg:text-[215px]"
             >
               {t("hero.grow")}
             </p>
@@ -72,7 +72,7 @@ export default function HeroSection() {
         <Reveal delay={0.08} className="mt-5 sm:hidden">
           <p
             aria-hidden="true"
-            className="select-none whitespace-nowrap font-display italic font-black leading-[0.82] tracking-tight text-chocolate text-[76px]"
+            className="select-none whitespace-nowrap font-impact uppercase leading-[0.8] tracking-tight text-chocolate text-[76px]"
           >
             {t("hero.grow")}
           </p>
@@ -93,7 +93,7 @@ export default function HeroSection() {
 
         <p
           aria-hidden="true"
-          className="mt-1 select-none font-display italic font-black leading-[0.9] tracking-tight text-chocolate text-[32px] sm:mt-2 sm:text-[46px] md:text-[62px] lg:text-[76px]"
+          className="mt-3 select-none font-display italic font-black leading-snug tracking-tight text-chocolate text-[22px] sm:mt-4 sm:text-[28px] md:text-[34px] lg:text-[40px]"
         >
           {t("hero.subheadline")}
         </p>
