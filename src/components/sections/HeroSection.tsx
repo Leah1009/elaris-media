@@ -44,12 +44,21 @@ export default function HeroSection() {
             }}
           />
 
-          <div className="absolute inset-0 flex items-center">
+          <div className="absolute inset-0 flex items-center justify-center">
             <p
               aria-hidden="true"
               className="select-none whitespace-nowrap font-impact uppercase text-chocolate sm:text-[130px] sm:leading-[0.8] sm:tracking-tight md:text-[180px] lg:text-[215px]"
             >
               {t("hero.grow")}
+            </p>
+          </div>
+
+          <div className="absolute inset-0 flex items-center justify-center pt-[9%]">
+            <p
+              aria-hidden="true"
+              className="select-none whitespace-nowrap font-display italic font-black text-cream-soft drop-shadow-[0_2px_14px_rgba(20,17,16,0.5)] sm:text-[30px] md:text-[42px] lg:text-[50px]"
+            >
+              {t("hero.subheadline")}
             </p>
           </div>
 
@@ -69,12 +78,18 @@ export default function HeroSection() {
           <Label className="left-[2%] top-[70%]">{t("services.s5.title")}</Label>
         </Reveal>
 
-        <Reveal delay={0.08} className="mt-5 sm:hidden">
+        <Reveal delay={0.08} className="relative mt-5 sm:hidden">
           <p
             aria-hidden="true"
             className="select-none whitespace-nowrap font-impact uppercase leading-[0.8] tracking-tight text-chocolate text-[76px]"
           >
             {t("hero.grow")}
+          </p>
+          <p
+            aria-hidden="true"
+            className="absolute inset-x-0 bottom-[6px] select-none whitespace-nowrap text-center font-display italic font-black text-cream-soft drop-shadow-[0_2px_10px_rgba(20,17,16,0.5)] text-[19px]"
+          >
+            {t("hero.subheadline")}
           </p>
         </Reveal>
 
@@ -91,14 +106,7 @@ export default function HeroSection() {
           </div>
         </Reveal>
 
-        <p
-          aria-hidden="true"
-          className="mt-3 select-none font-display italic font-black leading-snug tracking-tight text-chocolate text-[22px] sm:mt-4 sm:text-[28px] md:text-[34px] lg:text-[40px]"
-        >
-          {t("hero.subheadline")}
-        </p>
-
-        <Reveal delay={0.16} className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
+        <Reveal delay={0.16} className="mt-10 grid grid-cols-1 gap-3 sm:mt-8 sm:grid-cols-3 sm:gap-4">
           <div className="border border-ink/15 bg-cream-soft px-5 py-4">
             <p className="font-display text-base text-chocolate">{t("hero.stat1.label")}</p>
             <p className="mt-1 text-[12px] leading-snug text-chocolate/65">{t("hero.stat1.desc")}</p>
